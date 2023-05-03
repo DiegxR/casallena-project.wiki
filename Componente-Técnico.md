@@ -1,6 +1,6 @@
 # Generalidades 
 Nuestra aplicación fue desarrollada con estas herramientas:
-* [React js](https://react.dev/)
+* [React js](https://react.dev/): Librería para Javascript.
 * [Redux](https://redux.js.org/)
 * [Firebase](https://firebase.google.com/?hl=es)
 * [React Icons](https://react-icons.github.io/react-icons/)
