@@ -13,6 +13,10 @@ Los competidores/ referentes para el proyecto fueron:
 - Benjamín es un estudiante de teatro en la ciudad de Medellín. Para nutrir su visión artística necesita un espacio que lo conecte de forma mucho más integral con la cultura y su rutina diría, porque quiere mantenerse activo en las dinámicas del teatro de la ciudad mientras se forma como artista.
 
 ![image](https://user-images.githubusercontent.com/108704902/236116509-3196478f-a7b5-4b2c-a174-adb40e86bca4.png)
+ ### ¿Quién usaría casallena?
+
+![image](https://user-images.githubusercontent.com/108704902/236118154-2b51f091-8bd1-4689-a617-7ccf0d930629.png)
+
 
 # Entrevistas
 
