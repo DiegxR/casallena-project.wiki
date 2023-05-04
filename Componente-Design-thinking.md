@@ -14,9 +14,11 @@ Los competidores/ referentes para el proyecto fueron:
 
 ![image](https://user-images.githubusercontent.com/108704902/236116509-3196478f-a7b5-4b2c-a174-adb40e86bca4.png)
 
+# Entrevistas
 
+- Al consultar que es lo que nuestro publico objetico requería obtuvimos lo siguiente:
 
-
+![image](https://user-images.githubusercontent.com/108704902/236117750-4435b10d-f059-48ff-aac6-fbe82a55bfbc.png)
 
 
 # Prototipos
