@@ -1,11 +1,18 @@
 
 Nuestro componente de Design thinking consistió en el análisis y desarrollo de las siguientes puntos:
+# Análisis de nuestros referentes directos:
+- Los competidores/ referentes para el proyecto fueron: 
+![image](https://user-images.githubusercontent.com/108704902/236117088-c3890314-65f4-4052-b0fa-354d6f61a7ef.png)
+![image](https://user-images.githubusercontent.com/108704902/236117141-7e930a8f-4c28-4639-94da-4fb3d4438e4f.png)
 
 
 # User persona
 - Benjamín es un estudiante de teatro en la ciudad de Medellín. Para nutrir su visión artística necesita un espacio que lo conecte de forma mucho más integral con la cultura y su rutina diría, porque quiere mantenerse activo en las dinámicas del teatro de la ciudad mientras se forma como artista.
 
 ![image](https://user-images.githubusercontent.com/108704902/236116509-3196478f-a7b5-4b2c-a174-adb40e86bca4.png)
+
+
+
 
 
 
