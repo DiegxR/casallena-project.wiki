@@ -1,8 +1,11 @@
 
 Nuestro componente de Design thinking consistió en el análisis y desarrollo de las siguientes puntos:
 # Análisis de nuestros referentes directos:
-- Los competidores/ referentes para el proyecto fueron: 
-![image](https://user-images.githubusercontent.com/108704902/236117088-c3890314-65f4-4052-b0fa-354d6f61a7ef.png)
+Los competidores/ referentes para el proyecto fueron:
+- [Confama app ](https://www.comfama.com/)
+- [TodayTix](https://www.todaytix.com/)
+- [Project Z](https://www.projz.com/)
+
 ![image](https://user-images.githubusercontent.com/108704902/236117141-7e930a8f-4c28-4639-94da-4fb3d4438e4f.png)
 
 
