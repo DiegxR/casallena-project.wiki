@@ -20,6 +20,11 @@ Los competidores/ referentes para el proyecto fueron:
 
 ![image](https://user-images.githubusercontent.com/108704902/236117750-4435b10d-f059-48ff-aac6-fbe82a55bfbc.png)
 
+- Nos ayudaron frases como las siguientes:
+
+![image](https://user-images.githubusercontent.com/108704902/236117942-e52ae8d8-db5e-4569-833c-b87da7e2d90d.png)
+
+
 
 # Prototipos
 ### [Prototipo de mediana fidelidad](https://www.figma.com/proto/Dr334aZPMqeLX4HoiNnjrh/pantallas-con-patrones%2F-grillas%2F-componentes?node-id=704-17078&scaling=min-zoom&page-id=157%3A2085&starting-point-node-id=704%3A21662)
