@@ -1,4 +1,13 @@
 
+Nuestro componente de Design thinking consistió en el análisis y desarrollo de las siguientes puntos:
+
+
+# User persona
+- Benjamín es un estudiante de teatro en la ciudad de Medellín. Para nutrir su visión artística necesita un espacio que lo conecte de forma mucho más integral con la cultura y su rutina diría, porque quiere mantenerse activo en las dinámicas del teatro de la ciudad mientras se forma como artista.
+
+![image](https://user-images.githubusercontent.com/108704902/236116509-3196478f-a7b5-4b2c-a174-adb40e86bca4.png)
+
+
 
 # Prototipos
 ### [Prototipo de mediana fidelidad](https://www.figma.com/proto/Dr334aZPMqeLX4HoiNnjrh/pantallas-con-patrones%2F-grillas%2F-componentes?node-id=704-17078&scaling=min-zoom&page-id=157%3A2085&starting-point-node-id=704%3A21662)
